@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self-contained prose"
+  short_description: "Make shared documents clear to first-time readers"
+  default_prompt: "Use $self-contained-prose to prepare this document for readers who have not seen our earlier drafts."

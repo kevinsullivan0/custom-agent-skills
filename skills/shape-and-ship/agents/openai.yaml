@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shape and Ship"
+  short_description: "Shape an idea, review it, and get it done"
+  default_prompt: "Use $shape-and-ship to shape this request and complete it with proportionate review and verification."
