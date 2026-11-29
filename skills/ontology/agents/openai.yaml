@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ontology"
+  short_description: "Build and maintain shared conceptual models"
+  default_prompt: "Use $ontology to establish the objects, relationships, representations, and evidence boundaries for this task."

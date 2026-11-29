@@ -1,0 +1,4 @@
+interface:
+  display_name: "Keep Code Understood"
+  short_description: "Keep agent-written code human-understandable"
+  default_prompt: "Use $keep-code-understood to make this coding change while transferring the load-bearing understanding to me."

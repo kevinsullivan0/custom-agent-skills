@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Research"
+  short_description: "Flexible scholarly search and prior-art checks"
+  default_prompt: "Use $literature-research to investigate this scholarly question with adaptive keyword, web, arXiv, and OpenAlex search."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "IPYNB Inspector"
+  short_description: "Safely inspect notebooks read-only"
+  default_prompt: "Use $ipynb-inspector to summarize this notebook safely without editing it."

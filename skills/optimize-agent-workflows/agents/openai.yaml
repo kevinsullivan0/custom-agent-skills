@@ -1,0 +1,6 @@
+interface:
+  display_name: "Optimize Agent Workflows"
+  short_description: "Prevent waste in large agent workflows"
+  default_prompt: "Use $optimize-agent-workflows to shape this workflow for lower token and subscription usage without adding unnecessary optimization overhead."
+policy:
+  allow_implicit_invocation: true

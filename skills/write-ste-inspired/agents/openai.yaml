@@ -1,0 +1,14 @@
+interface:
+  display_name: Write in Light STE Style
+  short_description: Clear STE-inspired prose with a natural flow
+  default_prompt: Use $write-ste-inspired to make this explanation clear while preserving
+    its flow and meaning.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

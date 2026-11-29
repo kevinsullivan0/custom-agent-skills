@@ -1,0 +1,4 @@
+interface:
+  display_name: "Markdown to PDF"
+  short_description: "Render Markdown as shareable PDFs"
+  default_prompt: "Use $markdown-to-pdf to render this Markdown file as a PDF."

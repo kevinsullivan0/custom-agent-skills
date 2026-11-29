@@ -1,0 +1,4 @@
+interface:
+  display_name: "Course-Correct Explanation"
+  short_description: "Repair a technical explanation in progress"
+  default_prompt: "Use $course-correct-explanation to rebuild this explanation from our last shared point."

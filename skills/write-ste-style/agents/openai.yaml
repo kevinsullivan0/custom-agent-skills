@@ -1,0 +1,14 @@
+interface:
+  display_name: Write in Strict STE Style
+  short_description: Precise technical prose with strong STE constraints
+  default_prompt: Use $write-ste-style to explain this material precisely in strict
+    STE-inspired prose.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
