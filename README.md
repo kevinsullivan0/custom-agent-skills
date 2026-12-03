@@ -21,7 +21,7 @@ If a skill is missing from the Cloud catalog, name its file directly in your tas
 
 ## Tool dependencies
 
-Most skills contain only instructions. `autotoc` needs the [AutoTOC CLI](https://github.com/kevinsullivan0/autotoc). `delegate-to-antigravity` requires the Antigravity CLI and its local `codex-delegate` agent configuration. `ipynb-inspector` uses Go to build its notebook reader from the bundled source. `markdown-to-pdf` needs the `mdtopdf` wrapper around Quarto and Typst. The supervised-run instructions in `intent-and-completion` require the optional `verified-research-run` skill.
+Most skills contain only instructions. `autotoc` needs the [AutoTOC CLI](https://github.com/kevinsullivan0/autotoc). `delegate-to-antigravity` requires the Antigravity CLI and its local `codex-delegate` agent configuration. `ipynb-inspector` uses Go to build its notebook reader from the bundled source. `markdown-to-pdf` needs the `mdtopdf` wrapper around Quarto and Typst. The supervised-run instructions in `intent-and-completion` use the bundled `verified-research-run` skill, which requires Python 3.9+ and a configured local Codex CLI. Its optional QCA-Weave adapter also requires the corresponding project toolkit.
 
 ## Upstream skills
 
